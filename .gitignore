@@ -1,0 +1,22 @@
+# Carpetas generadas por Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Carpetas generadas por PyInstaller
+build/
+dist/
+*.spec
+
+# Portadas descargadas dinámicamente
+covers/
+
+# Config personal con tu API key y rutas privadas
+config.json
+
+# Entornos virtuales (por si acaso)
+venv/
+.env/
+
+# Archivos temporales de VSCode
+.vscode/

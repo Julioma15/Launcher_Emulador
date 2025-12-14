@@ -1,0 +1,17 @@
+{
+  "emulators": {
+    "dolphin": "",
+    "snes9x": "",
+    "desmume": "",
+    "project64": ""
+  },
+  "rom_folders": {
+    "GameCube/Wii (Dolphin)": "",
+    "SNES (Snes9x)": "",
+    "Nintendo DS (DeSmuME)": "",
+    "Nintendo 64 (Project64)": ""
+  },
+  "api_keys": {
+    "steamgriddb": ""
+  }
+}
